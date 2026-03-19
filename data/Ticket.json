@@ -1,0 +1,56 @@
+{
+    "863635169021919252": {
+        "User": "vinn_d",
+        "Status": "Create Ticket",
+        "TicketOption": "Suport Ticket"
+    },
+    "1343900520842006558": {
+        "User": "vinn_d",
+        "Status": "Ticket Deleted",
+        "TicketOption": "Report Ticket",
+        "ClosedBy": "863635169021919252",
+        "DeletedBy": "863635169021919252"
+    },
+    "1216246520849104977": {
+        "User": "vinn_d",
+        "Status": "Create Ticket",
+        "TicketOption": "Report Ticket",
+        "ClosedBy": "-",
+        "DeletedBy": "-"
+    },
+    "1344169435551895633": {
+        "User": "vinn_d",
+        "Status": "Ticket Deleted",
+        "TicketOption": "Report Ticket",
+        "ClosedBy": "863635169021919252",
+        "DeletedBy": "863635169021919252"
+    },
+    "1344184856975900735": {
+        "User": "vinn_d",
+        "Status": "Ticket Deleted",
+        "TicketOption": "Report Ticket",
+        "ClosedBy": "863635169021919252",
+        "DeletedBy": "863635169021919252"
+    },
+    "1344191083114004491": {
+        "User": "vinn_d",
+        "Status": "Ticket Deleted",
+        "TicketOption": "Report Ticket",
+        "ClosedBy": "863635169021919252",
+        "DeletedBy": "863635169021919252"
+    },
+    "1344532484557377587": {
+        "User": "vinn_d",
+        "Status": "Ticket Deleted",
+        "TicketOption": "Report Ticket",
+        "ClosedBy": "863635169021919252",
+        "DeletedBy": "863635169021919252"
+    },
+    "1344534594350874665": {
+        "User": "vinn_d",
+        "Status": "Ticket Deleted",
+        "TicketOption": "Report Ticket",
+        "ClosedBy": "863635169021919252",
+        "DeletedBy": "863635169021919252"
+    }
+}
